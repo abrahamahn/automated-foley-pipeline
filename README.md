@@ -34,15 +34,22 @@ The final output is a clean, machine-readable text format (e.g., JSON) that cont
 {
   "foley": [
     {"timestamp": "00:05", "description": "The sound of a key turning in a lock."},
-    {"timestamp": "00:07", "description": "The sound of footsteps on a wooden floor."},
+    {"timestamp": "00:07", "description": "The sound of footsteps on a wooden floor."}
   ],
   "fx": [
-    {"timestamp": "00:10", "description": "A loud, explosive crash as glass shatters."},
+    {"timestamp": "00:10", "description": "A loud, explosive crash as glass shatters."}
   ],
   "ambience": [
-    {"timestamp": "00:00", "description": "The sound of a quiet forest with birds chirping and leaves rustling."},
+    {"timestamp": "00:00", "description": "The sound of a quiet forest with birds chirping and leaves rustling."}
   ],
   "dialogue": [
     {"timestamp": "00:15", "description": "A man whispers, 'Is anyone there?'"}
   ]
 }
+```
+
+---
+
+### Setup & Training
+
+See [`pyproject.toml`](pyproject.toml) for pinned Video-LLaVA/PyTorch dependencies (Python 3.10 + CUDA) and [`TRAIN_AND_VALIDATE.md`](TRAIN_AND_VALIDATE.md) for dataset preparation, training, and validation instructions.
